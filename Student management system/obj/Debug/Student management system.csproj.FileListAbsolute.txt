@@ -1,0 +1,14 @@
+D:\Console\Student management system\Student management system\bin\Debug\Student management system.exe.config
+D:\Console\Student management system\Student management system\bin\Debug\Student management system.exe
+D:\Console\Student management system\Student management system\bin\Debug\Student management system.pdb
+D:\Console\Student management system\Student management system\obj\Debug\Student management system.csproj.AssemblyReference.cache
+D:\Console\Student management system\Student management system\obj\Debug\Student_management_system.AdminForm.resources
+D:\Console\Student management system\Student management system\obj\Debug\Student_management_system.Form1.resources
+D:\Console\Student management system\Student management system\obj\Debug\Student_management_system.Properties.Resources.resources
+D:\Console\Student management system\Student management system\obj\Debug\Student management system.csproj.GenerateResource.cache
+D:\Console\Student management system\Student management system\obj\Debug\Student management system.csproj.CoreCompileInputs.cache
+D:\Console\Student management system\Student management system\obj\Debug\Student management system.exe
+D:\Console\Student management system\Student management system\obj\Debug\Student management system.pdb
+D:\Console\Student management system\Student management system\obj\Debug\Student management system.exe.config
+D:\Console\Student management system\Student management system\obj\Debug\Student_management_system.InternalAdminForm.resources
+D:\Console\Student management system\Student management system\obj\Debug\Student_management_system.StudentFormBywayofAdmin.resources
