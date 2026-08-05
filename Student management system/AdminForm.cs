@@ -25,24 +25,36 @@ namespace Student_management_system
 
         private void button1_Click(object sender, EventArgs e)
         {
-            if (AdminorStudnet_txtbox.Text == "Admin" && Password_Txtbox.Text == "AdminPassword" && Admin_radio_btun.Checked)
+            try
             {
-                new InternalAdminForm().Show();
-                this.Hide();
+
+
+                if (AdminorStudnet_txtbox.Text == "Student" && Password_Txtbox.Text == "StudentPassword" && Student_radio_btn.Checked)
+                {
+                    new StudentForm().Show();
+                    this.Hide();
+                }
+                if (AdminorStudnet_txtbox.Text == "Admin" && Password_Txtbox.Text == "AdminPassword" && Admin_radio_btun.Checked )
+                {
+                    new InternalAdminForm().Show();
+                    this.Hide();
+                }
+
+                else
+                {
+                    MessageBox.Show("please enter the right name and password and click on the right radio button ....");
+                }
+              
+                 
             }
-            else if (Admin_radio_btun.Text == "Student" && Password_Txtbox.Text == "StudentPassword" && Student_radio_btn.Checked) 
+            catch (Exception EXC)
             {
-                new StudentForm().Show();
-                this.Hide();
+
+                MessageBox.Show(EXC.Message);
             }
-            else if((AdminorStudnet_txtbox.Text != "Admin" ||  Password_Txtbox.Text != "AdminPassword" )&& Admin_radio_btun.Checked == false )
-            {
-                MessageBox.Show("Please enter the right name and password and click the right radio button");
-            }
-            else if ((AdminorStudnet_txtbox.Text != "Student" || Password_Txtbox.Text != "AdminPassword") && Student_radio_btn.Checked == false)
-            {
-                MessageBox.Show("Please enter the right name and password then click the right radio button.");
-            }
+            
+           
+            
             
         }
     }

@@ -62,6 +62,7 @@
             // 
             // AdminorStudnet_txtbox
             // 
+            this.AdminorStudnet_txtbox.Font = new System.Drawing.Font("Microsoft Sans Serif", 12F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.AdminorStudnet_txtbox.Location = new System.Drawing.Point(198, 56);
             this.AdminorStudnet_txtbox.Multiline = true;
             this.AdminorStudnet_txtbox.Name = "AdminorStudnet_txtbox";
@@ -70,6 +71,7 @@
             // 
             // Password_Txtbox
             // 
+            this.Password_Txtbox.Font = new System.Drawing.Font("Microsoft Sans Serif", 12F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.Password_Txtbox.Location = new System.Drawing.Point(198, 106);
             this.Password_Txtbox.Multiline = true;
             this.Password_Txtbox.Name = "Password_Txtbox";
@@ -133,6 +135,7 @@
             this.Controls.Add(this.AdminorStudnet_txtbox);
             this.Controls.Add(this.Back_Btn);
             this.Controls.Add(this.button1);
+            this.FormBorderStyle = System.Windows.Forms.FormBorderStyle.FixedDialog;
             this.Name = "AdminForm";
             this.Text = "AdminForm";
             this.ResumeLayout(false);

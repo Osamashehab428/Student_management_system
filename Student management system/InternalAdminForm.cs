@@ -27,5 +27,18 @@ namespace Student_management_system
             new StudentFormBywayofAdmin().Show();
             this.Hide();
         }
+
+        private void opToolStripMenuItem_Click(object sender, EventArgs e)
+        {
+            new Course().Show();
+            this.Hide();
+        }
+
+        private void openToolStripMenuItem1_Click(object sender, EventArgs e)
+        {
+            new GradesByWayOfAdmin().Show();
+            this.Hide();
+
+        }
     }
 }

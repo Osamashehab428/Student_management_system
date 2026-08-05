@@ -37,6 +37,8 @@
             this.Delete_btn = new System.Windows.Forms.Button();
             this.dataGridView1 = new System.Windows.Forms.DataGridView();
             this.button1 = new System.Windows.Forms.Button();
+            this.Grade_Txtbox = new System.Windows.Forms.TextBox();
+            this.label1 = new System.Windows.Forms.Label();
             ((System.ComponentModel.ISupportInitialize)(this.dataGridView1)).BeginInit();
             this.SuspendLayout();
             // 
@@ -127,11 +129,31 @@
             this.button1.UseVisualStyleBackColor = true;
             this.button1.Click += new System.EventHandler(this.button1_Click);
             // 
+            // Grade_Txtbox
+            // 
+            this.Grade_Txtbox.Location = new System.Drawing.Point(239, 125);
+            this.Grade_Txtbox.Multiline = true;
+            this.Grade_Txtbox.Name = "Grade_Txtbox";
+            this.Grade_Txtbox.Size = new System.Drawing.Size(289, 31);
+            this.Grade_Txtbox.TabIndex = 9;
+            // 
+            // label1
+            // 
+            this.label1.AutoSize = true;
+            this.label1.Font = new System.Drawing.Font("Microsoft Sans Serif", 20F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.label1.Location = new System.Drawing.Point(31, 125);
+            this.label1.Name = "label1";
+            this.label1.Size = new System.Drawing.Size(175, 31);
+            this.label1.TabIndex = 10;
+            this.label1.Text = "Stdent Grade";
+            // 
             // StudentFormBywayofAdmin
             // 
             this.AutoScaleDimensions = new System.Drawing.SizeF(6F, 13F);
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
             this.ClientSize = new System.Drawing.Size(800, 642);
+            this.Controls.Add(this.label1);
+            this.Controls.Add(this.Grade_Txtbox);
             this.Controls.Add(this.button1);
             this.Controls.Add(this.dataGridView1);
             this.Controls.Add(this.Delete_btn);
@@ -160,5 +182,7 @@
         private System.Windows.Forms.Button Delete_btn;
         private System.Windows.Forms.DataGridView dataGridView1;
         private System.Windows.Forms.Button button1;
+        private System.Windows.Forms.TextBox Grade_Txtbox;
+        private System.Windows.Forms.Label label1;
     }
 }

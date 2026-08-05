@@ -1,42 +1,62 @@
 {
   "Version": 1,
-  "WorkspaceRootPath": "D:\\Console\\Student management system\\",
+  "WorkspaceRootPath": "D:\\Console\\Student_management_system\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{D8A9320E-9902-40AF-AD3C-5E0A317C99D7}|Student management system\\Student management system.csproj|d:\\console\\student management system\\student management system\\studentformbywayofadmin.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{D8A9320E-9902-40AF-AD3C-5E0A317C99D7}|Student management system\\Student management system.csproj|D:\\Console\\Student_management_system\\student management system\\studentform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{D8A9320E-9902-40AF-AD3C-5E0A317C99D7}|Student management system\\Student management system.csproj|solutionrelative:student management system\\studentform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D8A9320E-9902-40AF-AD3C-5E0A317C99D7}|Student management system\\Student management system.csproj|d:\\console\\student_management_system\\student management system\\studentformbywayofadmin.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{D8A9320E-9902-40AF-AD3C-5E0A317C99D7}|Student management system\\Student management system.csproj|solutionrelative:student management system\\studentformbywayofadmin.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{D8A9320E-9902-40AF-AD3C-5E0A317C99D7}|Student management system\\Student management system.csproj|D:\\Console\\Student management system\\student management system\\studentformbywayofadmin.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
-      "RelativeMoniker": "D:0:0:{D8A9320E-9902-40AF-AD3C-5E0A317C99D7}|Student management system\\Student management system.csproj|solutionrelative:student management system\\studentformbywayofadmin.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{D8A9320E-9902-40AF-AD3C-5E0A317C99D7}|Student management system\\Student management system.csproj|D:\\Console\\Student management system\\student management system\\internaladminform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{D8A9320E-9902-40AF-AD3C-5E0A317C99D7}|Student management system\\Student management system.csproj|D:\\Console\\Student_management_system\\student management system\\internaladminform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{D8A9320E-9902-40AF-AD3C-5E0A317C99D7}|Student management system\\Student management system.csproj|solutionrelative:student management system\\internaladminform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{D8A9320E-9902-40AF-AD3C-5E0A317C99D7}|Student management system\\Student management system.csproj|D:\\Console\\Student management system\\student management system\\internaladminform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "AbsoluteMoniker": "D:0:0:{D8A9320E-9902-40AF-AD3C-5E0A317C99D7}|Student management system\\Student management system.csproj|D:\\Console\\Student_management_system\\student management system\\studentformbywayofadmin.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{D8A9320E-9902-40AF-AD3C-5E0A317C99D7}|Student management system\\Student management system.csproj|solutionrelative:student management system\\studentformbywayofadmin.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D8A9320E-9902-40AF-AD3C-5E0A317C99D7}|Student management system\\Student management system.csproj|D:\\Console\\Student_management_system\\student management system\\internaladminform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
       "RelativeMoniker": "D:0:0:{D8A9320E-9902-40AF-AD3C-5E0A317C99D7}|Student management system\\Student management system.csproj|solutionrelative:student management system\\internaladminform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{D8A9320E-9902-40AF-AD3C-5E0A317C99D7}|Student management system\\Student management system.csproj|D:\\Console\\Student management system\\student management system\\adminform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{D8A9320E-9902-40AF-AD3C-5E0A317C99D7}|Student management system\\Student management system.csproj|D:\\Console\\Student_management_system\\student management system\\adminform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{D8A9320E-9902-40AF-AD3C-5E0A317C99D7}|Student management system\\Student management system.csproj|solutionrelative:student management system\\adminform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{D8A9320E-9902-40AF-AD3C-5E0A317C99D7}|Student management system\\Student management system.csproj|D:\\Console\\Student management system\\student management system\\adminform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "AbsoluteMoniker": "D:0:0:{D8A9320E-9902-40AF-AD3C-5E0A317C99D7}|Student management system\\Student management system.csproj|D:\\Console\\Student_management_system\\student management system\\adminform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
       "RelativeMoniker": "D:0:0:{D8A9320E-9902-40AF-AD3C-5E0A317C99D7}|Student management system\\Student management system.csproj|solutionrelative:student management system\\adminform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{D8A9320E-9902-40AF-AD3C-5E0A317C99D7}|Student management system\\Student management system.csproj|D:\\Console\\Student management system\\student management system\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{D8A9320E-9902-40AF-AD3C-5E0A317C99D7}|Student management system\\Student management system.csproj|D:\\Console\\Student_management_system\\student management system\\studentform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D8A9320E-9902-40AF-AD3C-5E0A317C99D7}|Student management system\\Student management system.csproj|solutionrelative:student management system\\studentform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D8A9320E-9902-40AF-AD3C-5E0A317C99D7}|Student management system\\Student management system.csproj|D:\\Console\\Student_management_system\\student management system\\gradesbywayofadmin.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{D8A9320E-9902-40AF-AD3C-5E0A317C99D7}|Student management system\\Student management system.csproj|solutionrelative:student management system\\gradesbywayofadmin.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D8A9320E-9902-40AF-AD3C-5E0A317C99D7}|Student management system\\Student management system.csproj|D:\\Console\\Student_management_system\\student management system\\coursesbywayofstudent.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{D8A9320E-9902-40AF-AD3C-5E0A317C99D7}|Student management system\\Student management system.csproj|solutionrelative:student management system\\coursesbywayofstudent.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D8A9320E-9902-40AF-AD3C-5E0A317C99D7}|Student management system\\Student management system.csproj|D:\\Console\\Student_management_system\\student management system\\course.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D8A9320E-9902-40AF-AD3C-5E0A317C99D7}|Student management system\\Student management system.csproj|solutionrelative:student management system\\course.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D8A9320E-9902-40AF-AD3C-5E0A317C99D7}|Student management system\\Student management system.csproj|D:\\Console\\Student_management_system\\student management system\\course.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{D8A9320E-9902-40AF-AD3C-5E0A317C99D7}|Student management system\\Student management system.csproj|solutionrelative:student management system\\course.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D8A9320E-9902-40AF-AD3C-5E0A317C99D7}|Student management system\\Student management system.csproj|D:\\Console\\Student_management_system\\student management system\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{D8A9320E-9902-40AF-AD3C-5E0A317C99D7}|Student management system\\Student management system.csproj|solutionrelative:student management system\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{D8A9320E-9902-40AF-AD3C-5E0A317C99D7}|Student management system\\Student management system.csproj|D:\\Console\\Student management system\\student management system\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "AbsoluteMoniker": "D:0:0:{D8A9320E-9902-40AF-AD3C-5E0A317C99D7}|Student management system\\Student management system.csproj|D:\\Console\\Student_management_system\\student management system\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
       "RelativeMoniker": "D:0:0:{D8A9320E-9902-40AF-AD3C-5E0A317C99D7}|Student management system\\Student management system.csproj|solutionrelative:student management system\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{D8A9320E-9902-40AF-AD3C-5E0A317C99D7}|Student management system\\Student management system.csproj|D:\\Console\\Student management system\\student management system\\studentform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
-      "RelativeMoniker": "D:0:0:{D8A9320E-9902-40AF-AD3C-5E0A317C99D7}|Student management system\\Student management system.csproj|solutionrelative:student management system\\studentform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
     }
   ],
   "DocumentGroupContainers": [
@@ -46,7 +66,7 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 1,
+          "SelectedChildIndex": 3,
           "Children": [
             {
               "$type": "Bookmark",
@@ -54,92 +74,157 @@
             },
             {
               "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "StudentForm.cs",
+              "DocumentMoniker": "D:\\Console\\Student_management_system\\Student management system\\StudentForm.cs",
+              "RelativeDocumentMoniker": "Student management system\\StudentForm.cs",
+              "ToolTip": "D:\\Console\\Student_management_system\\Student management system\\StudentForm.cs",
+              "RelativeToolTip": "Student management system\\StudentForm.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAqwBUAAAAPAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-03T04:44:33.189Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "AdminForm.cs [Design]",
+              "DocumentMoniker": "D:\\Console\\Student_management_system\\Student management system\\AdminForm.cs",
+              "RelativeDocumentMoniker": "Student management system\\AdminForm.cs",
+              "ToolTip": "D:\\Console\\Student_management_system\\Student management system\\AdminForm.cs [Design]",
+              "RelativeToolTip": "Student management system\\AdminForm.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-22T12:53:51.041Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
               "DocumentIndex": 0,
+              "Title": "StudentForm.cs [Design]",
+              "DocumentMoniker": "D:\\Console\\Student_management_system\\Student management system\\StudentForm.cs",
+              "RelativeDocumentMoniker": "Student management system\\StudentForm.cs",
+              "ToolTip": "D:\\Console\\Student_management_system\\Student management system\\StudentForm.cs [Design]",
+              "RelativeToolTip": "Student management system\\StudentForm.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-22T14:09:32.968Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
               "Title": "StudentFormBywayofAdmin.cs",
-              "DocumentMoniker": "D:\\Console\\Student management system\\Student management system\\StudentFormBywayofAdmin.cs",
+              "DocumentMoniker": "D:\\Console\\Student_management_system\\Student management system\\StudentFormBywayofAdmin.cs",
               "RelativeDocumentMoniker": "Student management system\\StudentFormBywayofAdmin.cs",
-              "ToolTip": "D:\\Console\\Student management system\\Student management system\\StudentFormBywayofAdmin.cs",
+              "ToolTip": "D:\\Console\\Student_management_system\\Student management system\\StudentFormBywayofAdmin.cs",
               "RelativeToolTip": "Student management system\\StudentFormBywayofAdmin.cs",
-              "ViewState": "AgIAACIAAAAAAAAAAAAQwC8AAAA2AAAAAAAAAA==",
+              "ViewState": "AgIAABkAAAAAAAAAAAAawCAAAABxAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-07-22T14:26:11.392Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 1,
-              "Title": "StudentFormBywayofAdmin.cs [Design]",
-              "DocumentMoniker": "D:\\Console\\Student management system\\Student management system\\StudentFormBywayofAdmin.cs",
-              "RelativeDocumentMoniker": "Student management system\\StudentFormBywayofAdmin.cs",
-              "ToolTip": "D:\\Console\\Student management system\\Student management system\\StudentFormBywayofAdmin.cs [Design]",
-              "RelativeToolTip": "Student management system\\StudentFormBywayofAdmin.cs [Design]",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-07-22T14:25:50.198Z"
-            },
-            {
-              "$type": "Document",
               "DocumentIndex": 2,
               "Title": "InternalAdminForm.cs",
-              "DocumentMoniker": "D:\\Console\\Student management system\\Student management system\\InternalAdminForm.cs",
+              "DocumentMoniker": "D:\\Console\\Student_management_system\\Student management system\\InternalAdminForm.cs",
               "RelativeDocumentMoniker": "Student management system\\InternalAdminForm.cs",
-              "ToolTip": "D:\\Console\\Student management system\\Student management system\\InternalAdminForm.cs",
+              "ToolTip": "D:\\Console\\Student_management_system\\Student management system\\InternalAdminForm.cs",
               "RelativeToolTip": "Student management system\\InternalAdminForm.cs",
-              "ViewState": "AgIAAAwAAAAAAAAAAIA8wBsAAAAYAAAAAAAAAA==",
+              "ViewState": "AgIAABsAAAAAAAAAAAAqwCgAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-07-22T14:24:14.416Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 8,
-              "Title": "StudentForm.cs [Design]",
-              "DocumentMoniker": "D:\\Console\\Student management system\\Student management system\\StudentForm.cs",
-              "RelativeDocumentMoniker": "Student management system\\StudentForm.cs",
-              "ToolTip": "D:\\Console\\Student management system\\Student management system\\StudentForm.cs [Design]",
-              "RelativeToolTip": "Student management system\\StudentForm.cs [Design]",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-07-22T14:09:32.968Z"
+              "WhenOpened": "2026-07-22T14:24:14.416Z",
+              "EditorCaption": ""
             },
             {
               "$type": "Document",
               "DocumentIndex": 3,
-              "Title": "InternalAdminForm.cs [Design]",
-              "DocumentMoniker": "D:\\Console\\Student management system\\Student management system\\InternalAdminForm.cs",
-              "RelativeDocumentMoniker": "Student management system\\InternalAdminForm.cs",
-              "ToolTip": "D:\\Console\\Student management system\\Student management system\\InternalAdminForm.cs [Design]",
-              "RelativeToolTip": "Student management system\\InternalAdminForm.cs [Design]",
+              "Title": "StudentFormBywayofAdmin.cs [Design]",
+              "DocumentMoniker": "D:\\Console\\Student_management_system\\Student management system\\StudentFormBywayofAdmin.cs",
+              "RelativeDocumentMoniker": "Student management system\\StudentFormBywayofAdmin.cs",
+              "ToolTip": "D:\\Console\\Student_management_system\\Student management system\\StudentFormBywayofAdmin.cs [Design]",
+              "RelativeToolTip": "Student management system\\StudentFormBywayofAdmin.cs [Design]",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-07-22T13:13:16.387Z"
+              "WhenOpened": "2026-07-22T14:25:50.198Z",
+              "EditorCaption": " [Design]"
             },
             {
               "$type": "Document",
               "DocumentIndex": 4,
-              "Title": "AdminForm.cs",
-              "DocumentMoniker": "D:\\Console\\Student management system\\Student management system\\AdminForm.cs",
-              "RelativeDocumentMoniker": "Student management system\\AdminForm.cs",
-              "ToolTip": "D:\\Console\\Student management system\\Student management system\\AdminForm.cs",
-              "RelativeToolTip": "Student management system\\AdminForm.cs",
-              "ViewState": "AgIAABgAAAAAAAAAAAAawCkAAAAiAAAAAAAAAA==",
+              "Title": "InternalAdminForm.cs [Design]",
+              "DocumentMoniker": "D:\\Console\\Student_management_system\\Student management system\\InternalAdminForm.cs",
+              "RelativeDocumentMoniker": "Student management system\\InternalAdminForm.cs",
+              "ToolTip": "D:\\Console\\Student_management_system\\Student management system\\InternalAdminForm.cs [Design]",
+              "RelativeToolTip": "Student management system\\InternalAdminForm.cs [Design]",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-07-22T12:55:36.095Z"
+              "WhenOpened": "2026-07-22T13:13:16.387Z",
+              "EditorCaption": " [Design]"
             },
             {
               "$type": "Document",
               "DocumentIndex": 5,
-              "Title": "AdminForm.cs [Design]",
-              "DocumentMoniker": "D:\\Console\\Student management system\\Student management system\\AdminForm.cs",
+              "Title": "AdminForm.cs",
+              "DocumentMoniker": "D:\\Console\\Student_management_system\\Student management system\\AdminForm.cs",
               "RelativeDocumentMoniker": "Student management system\\AdminForm.cs",
-              "ToolTip": "D:\\Console\\Student management system\\Student management system\\AdminForm.cs [Design]",
-              "RelativeToolTip": "Student management system\\AdminForm.cs [Design]",
+              "ToolTip": "D:\\Console\\Student_management_system\\Student management system\\AdminForm.cs",
+              "RelativeToolTip": "Student management system\\AdminForm.cs",
+              "ViewState": "AgIAABgAAAAAAAAAAAAowCwAAAB2AAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-07-22T12:53:51.041Z"
+              "WhenOpened": "2026-07-22T12:55:36.095Z",
+              "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 6,
+              "DocumentIndex": 8,
+              "Title": "GradesByWayOfAdmin.cs [Design]",
+              "DocumentMoniker": "D:\\Console\\Student_management_system\\Student management system\\GradesByWayOfAdmin.cs",
+              "RelativeDocumentMoniker": "Student management system\\GradesByWayOfAdmin.cs",
+              "ToolTip": "D:\\Console\\Student_management_system\\Student management system\\GradesByWayOfAdmin.cs [Design]",
+              "RelativeToolTip": "Student management system\\GradesByWayOfAdmin.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-04T22:32:34.698Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "CoursesByWayOfStudent.cs [Design]",
+              "DocumentMoniker": "D:\\Console\\Student_management_system\\Student management system\\CoursesByWayOfStudent.cs",
+              "RelativeDocumentMoniker": "Student management system\\CoursesByWayOfStudent.cs",
+              "ToolTip": "D:\\Console\\Student_management_system\\Student management system\\CoursesByWayOfStudent.cs [Design]",
+              "RelativeToolTip": "Student management system\\CoursesByWayOfStudent.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-03T04:45:26.676Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Course.cs",
+              "DocumentMoniker": "D:\\Console\\Student_management_system\\Student management system\\Course.cs",
+              "RelativeDocumentMoniker": "Student management system\\Course.cs",
+              "ToolTip": "D:\\Console\\Student_management_system\\Student management system\\Course.cs",
+              "RelativeToolTip": "Student management system\\Course.cs",
+              "ViewState": "AgIAACYAAAAAAAAAAAAAAD8AAAA0AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-03T01:14:55.937Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "Course.cs [Design]",
+              "DocumentMoniker": "D:\\Console\\Student_management_system\\Student management system\\Course.cs",
+              "RelativeDocumentMoniker": "Student management system\\Course.cs",
+              "ToolTip": "D:\\Console\\Student_management_system\\Student management system\\Course.cs [Design]",
+              "RelativeToolTip": "Student management system\\Course.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-03T01:04:52.692Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
               "Title": "Form1.cs",
-              "DocumentMoniker": "D:\\Console\\Student management system\\Student management system\\Form1.cs",
+              "DocumentMoniker": "D:\\Console\\Student_management_system\\Student management system\\Form1.cs",
               "RelativeDocumentMoniker": "Student management system\\Form1.cs",
-              "ToolTip": "D:\\Console\\Student management system\\Student management system\\Form1.cs",
+              "ToolTip": "D:\\Console\\Student_management_system\\Student management system\\Form1.cs",
               "RelativeToolTip": "Student management system\\Form1.cs",
               "ViewState": "AgIAAA0AAAAAAAAAAAAvwBsAAAAMAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
@@ -147,11 +232,11 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 7,
+              "DocumentIndex": 13,
               "Title": "Form1.cs [Design]",
-              "DocumentMoniker": "D:\\Console\\Student management system\\Student management system\\Form1.cs",
+              "DocumentMoniker": "D:\\Console\\Student_management_system\\Student management system\\Form1.cs",
               "RelativeDocumentMoniker": "Student management system\\Form1.cs",
-              "ToolTip": "D:\\Console\\Student management system\\Student management system\\Form1.cs [Design]",
+              "ToolTip": "D:\\Console\\Student_management_system\\Student management system\\Form1.cs [Design]",
               "RelativeToolTip": "Student management system\\Form1.cs [Design]",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-07-22T12:34:09.881Z"

@@ -16,5 +16,10 @@ namespace Student_management_system
         {
             InitializeComponent();
         }
+
+        private void openToolStripMenuItem_Click(object sender, EventArgs e)
+        {
+               
+        }
     }
 }

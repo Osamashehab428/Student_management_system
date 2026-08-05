@@ -13,7 +13,7 @@ namespace Student_management_system
 {
     public partial class StudentFormBywayofAdmin : Form
     {
-        string sql = "Data Source=DESKTOP-52RJHIT;Database=DBO_Student_Management;Integrated Security=True;";
+        string sql = "Data Source=DESKTOP-52RJHIT;Initial Catalog=DBO_Student_Management_System;Integrated Security=True;";
         public StudentFormBywayofAdmin()
         {
             InitializeComponent();
@@ -29,8 +29,8 @@ namespace Student_management_system
             SqlConnection conn = new SqlConnection(sql);
             conn.Open();
 
-            string sqlCommand = "insert into Student_Table(Student_Name,Stuen_Age)\r" +
-                "\nvalues('"+StudentName_txtbox.Text+"','"+StudentAge_Txtbox.Text+"');";
+            string sqlCommand = "insert into Student_Table(Student_Name, Sudent_Age, Student_Grade)" 
+                           + "values('"+StudentName_txtbox.Text+"',"+StudentAge_Txtbox.Text+","+Grade_Txtbox.Text+")";
             SqlCommand cmd = new SqlCommand(sqlCommand, conn);
 
             int x =cmd.ExecuteNonQuery();
